@@ -26,3 +26,6 @@ package-lock.json
 # Local CV sources and editor lock files
 *.docx
 .~*
+
+# Local sources: CV drafts (submission version is private), raw demo videos
+_source/
