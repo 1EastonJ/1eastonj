@@ -7,12 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-Yidong (Easton) Jiang is an **M.S. student in Computer Science** at the **University of North Carolina at Chapel Hill (UNC)**.
+Yidong (Easton) Jiang is an **M.S. student in Computer Science** at the **University of North Carolina at Chapel Hill (UNC)**, advised by **[Prof. Mingyu Ding](https://dingmyu.github.io/)**.
 He received his B.Eng. in Data Science from the **School of Data Science**, **University of Science and Technology of China (USTC)** in 2026.
 During his undergraduate studies, he was a visiting student under the supervision of **[Prof. Xiaobin Xiong](https://scholar.google.com/citations?user=hBqDFBoAAAAJ&hl=en)** at the **University of Wisconsin–Madison**, and worked with **[Prof. Yanyong Zhang](https://scholar.google.com/citations?user=qfbPQ1YAAAAJ&hl=en)** at USTC.
 He also gained research experience under **[Prof. Rong Zheng](https://scholar.google.com/citations?user=uFKeXskAAAAJ&hl=zh-CN)** at **McMaster University** and **[Prof. Kani Chen](https://scholar.google.com/citations?user=h3ONKjwAAAAJ&hl=en)** at **HKUST**.
 
-His research interests lie in **robotics and control**, including **whole-body teleoperation**, **reinforcement learning**, and **model-based methods**.
+His research interests lie in **robotics and embodied AI**, including **humanoid whole-body loco-manipulation**, **contact-rich interaction**, **dynamic locomotion**, and **reinforcement learning**.
 ![Research Overview](files/research_map.png)
 
 ---
@@ -28,7 +28,7 @@ His research interests lie in **robotics and control**, including **whole-body t
     </td>
     <td style="vertical-align:middle; border:none;">
       <span style="font-size:18px; font-weight:600;">University of North Carolina at Chapel Hill (UNC)</span> — <i>Department of Computer Science</i><br>
-      <i>M.S. in Computer Science</i><br>
+      <i>M.S. in Computer Science</i>, Advisor: <a href="https://dingmyu.github.io/">Prof. Mingyu Ding</a><br>
       <span style="font-size:16px;"><i>Aug 2026 – Present</i></span>
     </td>
   </tr>
