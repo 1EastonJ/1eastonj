@@ -99,7 +99,7 @@ His research interests lie in **robotics and control**, including **whole-body t
     <source src="files/quadruped_flips.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
-  <p class="proj-desc">A real quadruped robot performs 360° and 720° front and back flips by exploiting the elastic rebound of a trampoline for extended airtime. Paper under review.</p>
+  <p class="proj-desc">A real quadruped robot performs 360° and 720° front and back flips on a trampoline. Paper under review.</p>
 </div>
 
 <div class="proj">
@@ -109,7 +109,7 @@ His research interests lie in **robotics and control**, including **whole-body t
     <source src="files/humanoid_hug_carry.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
-  <p class="proj-desc">A humanoid establishes whole-body contact with a large object and keeps it stable while opening a door and carrying it to a new table (simulation, 2× speed). Paper under review.</p>
+  <p class="proj-desc">A humanoid hugs a large box with its whole body, keeps the contact stable while opening a door, and carries the box to a new table (simulation, 2× speed). Paper under review.</p>
 </div>
 
 <div class="proj">
