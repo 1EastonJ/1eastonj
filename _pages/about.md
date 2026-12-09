@@ -7,9 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-Yidong (Easton) Jiang is a senior undergraduate student at the **School of Data Science**, **University of Science and Technology of China (USTC)**, and is now a visiting student under the supervision of **[Prof. Xiaobin Xiong](https://scholar.google.com/citations?user=hBqDFBoAAAAJ&hl=en)** at the **University of Wisconsin–Madison**.  
-He also works with **[Prof. Yanyong Zhang](https://scholar.google.com/citations?user=qfbPQ1YAAAAJ&hl=en)** from the School of Data Science, USTC.  
-Previously, he gained research experience under **[Prof. Rong Zheng](https://scholar.google.com/citations?user=uFKeXskAAAAJ&hl=zh-CN)** at **McMaster University** and **[Prof. Kani Chen](https://scholar.google.com/citations?user=h3ONKjwAAAAJ&hl=en)** at **HKUST**.
+Yidong (Easton) Jiang is an **M.S. student in Computer Science** at the **University of North Carolina at Chapel Hill (UNC)**.
+He received his B.Eng. in Data Science from the **School of Data Science**, **University of Science and Technology of China (USTC)** in 2026.
+During his undergraduate studies, he was a visiting student under the supervision of **[Prof. Xiaobin Xiong](https://scholar.google.com/citations?user=hBqDFBoAAAAJ&hl=en)** at the **University of Wisconsin–Madison**, and worked with **[Prof. Yanyong Zhang](https://scholar.google.com/citations?user=qfbPQ1YAAAAJ&hl=en)** at USTC.
+He also gained research experience under **[Prof. Rong Zheng](https://scholar.google.com/citations?user=uFKeXskAAAAJ&hl=zh-CN)** at **McMaster University** and **[Prof. Kani Chen](https://scholar.google.com/citations?user=h3ONKjwAAAAJ&hl=en)** at **HKUST**.
 
 His research interests lie in **robotics and control**, including **whole-body teleoperation**, **reinforcement learning**, and **model-based methods**.
 ![Research Overview](files/research_map.png)
@@ -20,6 +21,20 @@ His research interests lie in **robotics and control**, including **whole-body t
 🎓 Education
 ======
 <table style="width:100%; border-collapse:collapse; border:none; font-size:17px; line-height:1.55;">
+  <!-- UNC -->
+  <tr style="border:none;">
+    <td style="width:20%; vertical-align:middle; text-align:center; border:none;">
+      <img src="files/unc_logo.png" alt="UNC Chapel Hill Logo" width="100" style="margin-top:4px;">
+    </td>
+    <td style="vertical-align:middle; border:none;">
+      <span style="font-size:18px; font-weight:600;">University of North Carolina at Chapel Hill (UNC)</span> — <i>Department of Computer Science</i><br>
+      <i>M.S. in Computer Science</i><br>
+      <span style="font-size:16px;"><i>Aug 2026 – Present</i></span>
+    </td>
+  </tr>
+
+  <tr style="height:35px; border:none;"></tr>
+
   <!-- UW–Madison -->
   <tr style="border:none;">
     <td style="width:20%; vertical-align:middle; text-align:center; border:none;">
@@ -42,7 +57,7 @@ His research interests lie in **robotics and control**, including **whole-body t
     <td style="vertical-align:middle; border:none;">
       <span style="font-size:18px; font-weight:600;">University of Science and Technology of China (USTC)</span> — <i>School of Data Science (DS)</i><br>
       <i>B.Eng. in Data Science</i><br>
-      <span style="font-size:16px;"><i>Sep 2022 – Jun 2026 (expected)</i></span>
+      <span style="font-size:16px;"><i>Sep 2022 – Jun 2026</i></span>
     </td>
   </tr>
 
@@ -65,83 +80,77 @@ His research interests lie in **robotics and control**, including **whole-body t
   
 ---
 
-🎥 Some demo of my recent projects
+🎥 Project Demos
 ======
-<h3 style="font-size:19px; font-weight:700; margin-bottom:0.5em; margin-top:1.4em;">
-🔁 Transfer RL Framework (Isaac Gym → Isaac Lab, Homie)
-</h3>
+<style>
+.proj { margin: 1.6em 0 2.2em 0; }
+.proj-title { font-size: 19px; font-weight: 700; margin: 0 0 0.15em 0; }
+.proj-date { font-size: 14px; color: #777; margin-bottom: 0.6em; }
+.proj-video { width: 100%; max-width: 560px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); display: block; }
+.proj-desc { font-size: 15px; color: #444; margin: 0.6em 0 0 0; max-width: 560px; }
+.proj-link { font-size: 16px; color: #2b6def; text-decoration: none; margin-left: 6px; border-bottom: 2px solid transparent; }
+.proj-link:hover { border-bottom-color: #2b6def; }
+</style>
 
-<video width="560" controls style="border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
-  <source src="files/homie_transfer.mp4" type="video/mp4">
-</video>
+<div class="proj">
+  <h3 class="proj-title">🤸 Quadruped Front &amp; Back Flips (360° / 720°)</h3>
+  <div class="proj-date">Dec 2026</div>
+  <video class="proj-video" controls preload="metadata" muted loop playsinline>
+    <source src="files/quadruped_flips.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p class="proj-desc">Highly dynamic aerial maneuvers on hardware. Paper under review.</p>
+</div>
 
+<div class="proj">
+  <h3 class="proj-title">🔁 Transfer RL Framework (Isaac Gym → Isaac Lab, Homie)</h3>
+  <div class="proj-date">Jan 2026</div>
+  <video class="proj-video" controls preload="metadata">
+    <source src="files/homie_transfer.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p class="proj-desc">Porting a humanoid RL training pipeline from Isaac Gym to Isaac Lab.</p>
+</div>
 
-<h3 style="font-size:19px; font-weight:700; margin-bottom:0.5em; margin-top:1.4em;">
-🤖 Whole-body Teleoperation (G1 Whole-body)
-<a href="https://github.com/1EastonJ/vive_g1_whbody"
-   style="color:#2b6def; text-decoration:none; border-bottom:2px solid transparent; margin-left:6px;"
-   onmouseover="this.style.borderBottom='2px solid #2b6def'"
-   onmouseout="this.style.borderBottom='2px solid transparent'">
-   [code]
-</a>
-</h3>
-<video width="560" height="315" controls style="border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
-  <source src="files/g1_wholebody_demo.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<div class="proj">
+  <h3 class="proj-title">🤖 Whole-body Teleoperation (Unitree G1) <a class="proj-link" href="https://github.com/1EastonJ/vive_g1_whbody">[code]</a></h3>
+  <div class="proj-date">Sep 2025</div>
+  <video class="proj-video" controls preload="metadata">
+    <source src="files/g1_wholebody_demo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p class="proj-desc">VR-based whole-body teleoperation of a humanoid robot.</p>
+</div>
 
-<h3 style="font-size:19px; font-weight:700; margin-bottom:0.5em; margin-top:1.4em;">
-🧠 Upper-body Teleoperation (G1 Half-body)
-<a href="https://github.com/1EastonJ/vive_g1_hfbody"
-   style="color:#2b6def; text-decoration:none; border-bottom:2px solid transparent; margin-left:6px;"
-   onmouseover="this.style.borderBottom='2px solid #2b6def'"
-   onmouseout="this.style.borderBottom='2px solid transparent'">
-   [code]
-</a>
-</h3>
-<video width="560" height="315" controls style="border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
-  <source src="files/g1_halfbody_demo.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<div class="proj">
+  <h3 class="proj-title">🦾 Robot Arm Teleoperation <a class="proj-link" href="https://github.com/1EastonJ/vive_piper">[code]</a></h3>
+  <div class="proj-date">Sep 2025</div>
+  <video class="proj-video" controls preload="metadata">
+    <source src="files/piper_teleop.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p class="proj-desc">VR-based teleoperation of a robot arm.</p>
+</div>
 
-<h3 style="font-size:19px; font-weight:700; margin-bottom:0.5em; margin-top:1.4em;">
-🦾 Robot Arm Teleoperation
-<a href="https://github.com/1EastonJ/vive_piper"
-   style="color:#2b6def; text-decoration:none; border-bottom:2px solid transparent; margin-left:6px;"
-   onmouseover="this.style.borderBottom='2px solid #2b6def'"
-   onmouseout="this.style.borderBottom='2px solid transparent'">
-   [code]
-</a>
-</h3>
-<video width="560" height="315" controls style="border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
-  <source src="files/piper_teleop.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
-
-
-
-
-
-<h3 style="font-size:19px; font-weight:700; margin-bottom:0.5em; margin-top:2em;">
-🌀 Model-based UAV Tracking
-</h3>
-<video width="560" height="315" controls style="border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
-  <source src="files/UAV_tracking.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+<div class="proj">
+  <h3 class="proj-title">🌀 Model-based UAV Tracking</h3>
+  <div class="proj-date">Jul 2025</div>
+  <video class="proj-video" controls preload="metadata">
+    <source src="files/UAV_tracking.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p class="proj-desc">Tracking UAVs from noisy 5G-A base station data with model-based filtering (MobiSys 2026).</p>
+</div>
 
 
 ---
 
 News
 ======
+- 🎓 **2026.08:** Started the **M.S. in Computer Science** at the **University of North Carolina at Chapel Hill**.
+
 - 📄 **2026.03:** Paper *“Needle in a Haystack: Tracking UAVs from Massive Noise in Real-World 5G-A Base Station Data”* accepted at **ACM MobiSys 2026**.
 
-- 🧠 **2025.08 – Present:** Visiting student at the **University of Wisconsin–Madison**, working on **robotics and control** under **Prof. Xiaobin Xiong**.   
+- 🧠 **2025.08 – 2026.06:** Visiting student at the **University of Wisconsin–Madison**, working on **robotics and control** under **Prof. Xiaobin Xiong**.
 
-- 🎓 **2022.09 – Present:** Undergraduate student at the **School of Data Science**, **University of Science and Technology of China (USTC)**.
- 
-
-
-
-
+- 🎓 **2022.09 – 2026.06:** B.Eng. in Data Science at the **University of Science and Technology of China (USTC)**.

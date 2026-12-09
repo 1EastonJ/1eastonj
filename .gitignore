@@ -18,3 +18,7 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# Raw footage (too large for GitHub)
+*_raw.mp4
+.DS_Store
