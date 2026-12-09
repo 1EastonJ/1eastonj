@@ -22,3 +22,7 @@ package-lock.json
 # Raw footage (too large for GitHub)
 *_raw.mp4
 .DS_Store
+
+# Local CV sources and editor lock files
+*.docx
+.~*

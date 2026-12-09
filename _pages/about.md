@@ -103,6 +103,16 @@ His research interests lie in **robotics and control**, including **whole-body t
 </div>
 
 <div class="proj">
+  <h3 class="proj-title">🤗 Humanoid Whole-Body Loco-Manipulation: Hug, Carry &amp; Pass Through a Door</h3>
+  <div class="proj-date">Dec 2026</div>
+  <video class="proj-video" controls preload="metadata" muted loop playsinline>
+    <source src="files/humanoid_hug_carry.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p class="proj-desc">A humanoid hugs a box with its whole body, opens a door, and carries the box to a new table (simulation, 2× speed). Paper under review.</p>
+</div>
+
+<div class="proj">
   <h3 class="proj-title">🔁 Transfer RL Framework (Isaac Gym → Isaac Lab, Homie)</h3>
   <div class="proj-date">Jan 2026</div>
   <video class="proj-video" controls preload="metadata">
